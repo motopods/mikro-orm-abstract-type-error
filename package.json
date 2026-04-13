@@ -1,0 +1,25 @@
+{
+  "name": "@mikro-orm/reproduction",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "vitest run",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Martin Adamek",
+  "license": "MIT",
+  "dependencies": {
+    "@mikro-orm/core": "^7.0.10",
+    "@mikro-orm/decorators": "^7.0.10",
+    "@mikro-orm/reflection": "^7.0.10",
+    "@mikro-orm/sqlite": "^7.0.10",
+    "reflect-metadata": "^0.2.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  }
+}
